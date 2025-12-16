@@ -1,0 +1,9 @@
+/build/
+/.dart_tool/
+/.packages
+.pub-cache/
+/android/.gradle/
+/android/local.properties
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/Generated.swift
+.env
